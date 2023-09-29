@@ -15,12 +15,13 @@ Launch RPi Imager, and select the OS. I recommend "Raspberry Pi OS Lite (64-bit)
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/656fd6aa-9354-4b3e-96b3-1b5294893bc5)
 
+![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
+
 ### Step 4
 Select your inserted micro-SD card as the storage device.
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/bf1ec01d-345a-421f-9fac-a54b7fd6b003)
 
-![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
 
 ### Step 5
 Settings should correspond to the screenshot below:
