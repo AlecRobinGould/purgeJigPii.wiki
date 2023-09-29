@@ -10,11 +10,12 @@ Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 ### Step 2
 Insert your micro-SD card into your PC.
 
+![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
+
 ### Step 3
 Launch RPi Imager, and select the OS. I recommend "Raspberry Pi OS Lite (64-bit)" Bullseye. There is no guarantee if bullseye is not chosen...
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/656fd6aa-9354-4b3e-96b3-1b5294893bc5)
-![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
 
 ### Step 4
 Select your inserted micro-SD card as the storage device.
@@ -33,6 +34,7 @@ Write the image to the micro-SD card:
 NOTE: This will wipe any data on the micro-SD card!
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/91715205-2240-4753-8687-7ff1af8e26ce)
+
 
 Wait til the verification is complete before removing.
 
