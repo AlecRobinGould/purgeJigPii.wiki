@@ -36,7 +36,6 @@ If ssh does not connect, wait 1 minute and try again. After 5 minutes, go back t
 Type in the following commands:
 sudo apt install git
 sudo apt install python3-pip
-pip3 install -r List_of_dependencies.txt
 sudo apt-get install screen
 
 
