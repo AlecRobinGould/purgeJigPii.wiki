@@ -10,8 +10,6 @@ Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 ### Step 2
 Insert your micro-SD card into your PC.
 
-![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
-
 ### Step 3
 Launch RPi Imager, and select the OS. I recommend "Raspberry Pi OS Lite (64-bit)" Bullseye. There is no guarantee if bullseye is not chosen...
 
@@ -21,6 +19,8 @@ Launch RPi Imager, and select the OS. I recommend "Raspberry Pi OS Lite (64-bit)
 Select your inserted micro-SD card as the storage device.
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/bf1ec01d-345a-421f-9fac-a54b7fd6b003)
+
+![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/d7f5cf76-6711-481d-985e-a731be423584)
 
 ### Step 5
 Settings should correspond to the screenshot below:
