@@ -26,7 +26,7 @@ Select your inserted micro-SD card as the storage device.
 ### Step 5
 Settings should correspond to the screenshot below:
 The hostname and username and password can be whatever you like. Just remember it...
-You should know the passeword to EMSS wifi ;)
+You should know the password to EMSS wifi ;)
 
 ![image](https://github.com/AlecRobinGould/purgeJigPii/assets/95220293/40791d88-b19c-458c-bad7-17fd6fc1983e)
 
